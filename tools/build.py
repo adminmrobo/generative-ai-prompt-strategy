@@ -98,6 +98,18 @@ def aicheck_box(a):
     return h
 
 
+def scene_fig(num, tail, after=None):
+    """assets/sc_NN_tail.webp 가 있을 때만 장면 그림을 넣는다."""
+    import images as IM
+    for (cn, t, aft, _ko, _en, _p, alt, cap) in IM.SCENES:
+        if cn == num and t == tail and (after is None or aft == after):
+            key = IM.scene_key(num, tail)
+            if os.path.exists(os.path.join(REPO, 'assets', key + '.webp')):
+                return (f'<figure class="scene"><img class="px" src="assets/{key}.webp" width="1200" height="800" '
+                        f'alt="{e(alt)}" loading="lazy" decoding="async"><figcaption>{cap}</figcaption></figure>')
+    return ''
+
+
 def level(L, i):
     h = f'<section class="level" id="lv{i}"><div class="wrap">'
     h += f'<div class="lvhead"><span class="lvnum">단계 {i}</span><div class="tags">' + ''.join(f'<span class="tag">{t}</span>' for t in L.get('tags', [])) + '</div></div>'
@@ -248,7 +260,9 @@ def page(C, chapters):
     h += '</div></section>'
     H.append(h)
     for i, L in enumerate(C['levels']):
-        H.append(level(L, i + 1))
+        lv = level(L, i + 1)
+        sc = scene_fig(n, 'mid', i + 1)
+        H.append(lv[:-len('</div></section>')] + sc + '</div></section>' if sc else lv)
     # duel
     D = C['duel']
     h = f'<section class="level" id="duel"><div class="wrap"><h2>대결 — {D["title"]}</h2><p class="sub">{D["sub"]}</p>'
@@ -265,7 +279,7 @@ def page(C, chapters):
     H.append(h)
     # outro
     O = C['outro']
-    H.append(f'<section class="level" id="outro"><div class="wrap"><h2>{O["title"]}</h2>' + dialog(O['talk']) + (f'<p class="interp">{O["next"]}</p>' if O.get('next') else '') + '</div></section>')
+    H.append(f'<section class="level" id="outro"><div class="wrap"><h2>{O["title"]}</h2>' + scene_fig(n, 'outro') + dialog(O['talk']) + (f'<p class="interp">{O["next"]}</p>' if O.get('next') else '') + '</div></section>')
     # kg
     K = C['kg']
     h = '<section class="level" id="kg"><div class="wrap"><h2>지식 색인 — 이 페이지에서 찾아보기</h2><p class="sub">낱말을 누르면 그 낱말을 다룬 자리로 갑니다.</p><div class="kgterms">'

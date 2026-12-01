@@ -62,7 +62,8 @@ index.html                 목차
 practice/index.html        마지막 장 · 실전 연습장
 assets/                    표지(cover_NN) · 공유 미리보기(og_NN) · 목차 썸네일(thumb_NN)
 docs/pdf/                  교안 PDF · 12컷 만화 PDF
-docs/chNN/                 표지 지시문(COVER_NN_*.md, Genspark용) · 이전 판 그림 명세(IMG_*)
+docs/genspark/              Genspark 그림 요청 꾸러미(요청문 8개 · 저장 이름 체크리스트)
+docs/chNN/                 이전 판 그림 명세(IMG_*) · 지난 표지 지시문
 docs/KG_00_registry.json   9장 지식 색인 등록부
 tools/                     페이지 빌더 (아래)
 ```
@@ -76,14 +77,18 @@ cd tools
 python3 build.py            # 1~9장 전부 (python3 build.py 3 → 3장만)
 python3 build_extra.py      # 목차와 실전 연습장
 python3 covers.py 1 2 3     # 임시 표지 합성 (CHAR_PACK=캐릭터 팩 motions 폴더 경로)
+python3 genspark.py         # 그림 목록(images.py) → docs/genspark/ 요청문 다시 만들기
+python3 import_images.py ~/Downloads/genspark   # 받은 그림 크기 맞추기 + 페이지 다시 만들기
 ```
 
 빌더는 만들 때마다 금지어 검사를 하고, 걸리면 파일 이름과 위치를 알려 줍니다.
 
 ## 그림
 
-- 5·6·7장 표지는 기존 Genspark 표지를 그대로 씁니다.
-- 1·2·3·4·8·9장 표지는 캐릭터 팩 [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)의 전신 그림과 픽셀 소품을 합성한 **임시 표지**입니다. `docs/chNN/COVER_NN_*.md`의 지시문으로 받은 그림으로 바꾸면 됩니다.
+- 그림은 모두 Genspark로 받습니다. 필요한 그림 27장(표지 9장 16:9, 장면 18장 3:2)의 목록은 `tools/images.py`에, 요청문은 `docs/genspark/`에 있습니다. 순서는 `docs/genspark/README.md`를 따릅니다(목차 표지를 먼저 받아 그림체를 확인).
+- 지금 걸린 표지 중 **5장만 Genspark 그림**입니다. 목차와 1·2·3·4·6·7·8·9장은 캐릭터 팩 [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions) 그림과 픽셀 소품을 합성한 **임시 표지**입니다.
+- 장면 그림(장마다 본문 가운데 1장, 아웃트로 1장)은 `assets/sc_NN_mid.webp`, `sc_NN_outro.webp` 파일이 있을 때만 페이지에 들어갑니다.
+- 받은 그림은 키 이름(`cover_03`, `sc_08_mid` …)이 파일 이름에 들어가게 저장한 뒤 `tools/import_images.py`로 넣습니다. 표지는 1600×900, og 1200×630, 썸네일 640×360, 장면은 1200×800 WebP로 맞춥니다.
 - 본문 대화의 얼굴 그림은 같은 캐릭터 팩의 96px 표정 그림입니다.
 
 ## 외국어판
