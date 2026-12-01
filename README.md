@@ -86,7 +86,7 @@ python3 import_images.py ~/Downloads/genspark   # 받은 그림 크기 맞추기
 ## 그림
 
 - 그림은 모두 Genspark로 받습니다. 필요한 그림 27장(표지 9장 16:9, 장면 18장 3:2)의 목록은 `tools/images.py`에, 요청문은 `docs/genspark/`에 있습니다. 순서는 `docs/genspark/README.md`를 따릅니다(목차 표지를 먼저 받아 그림체를 확인).
-- 지금 걸린 표지 중 **5장만 Genspark 그림**입니다. 목차와 1·2·3·4·6·7·8·9장은 캐릭터 팩 [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions) 그림과 픽셀 소품을 합성한 **임시 표지**입니다.
+- 표지 10장(목차·1~9장)과 장면 18장 모두 Genspark 16비트 픽셀아트입니다(2026-12-02 반영). 5장 표지는 앞서 받은 그림, 나머지 27장은 이번 요청 꾸러미로 받았습니다.
 - 장면 그림(장마다 본문 가운데 1장, 아웃트로 1장)은 `assets/sc_NN_mid.webp`, `sc_NN_outro.webp` 파일이 있을 때만 페이지에 들어갑니다.
 - 받은 그림은 키 이름(`cover_03`, `sc_08_mid` …)이 파일 이름에 들어가게 저장한 뒤 `tools/import_images.py`로 넣습니다. 표지는 1600×900, og 1200×630, 썸네일 640×360, 장면은 1200×800 WebP로 맞춥니다.
 - 본문 대화의 얼굴 그림은 같은 캐릭터 팩의 96px 표정 그림입니다.
