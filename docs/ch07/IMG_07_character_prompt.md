@@ -3,7 +3,7 @@
 | 항목 | 내용 |
 |---|---|
 | 페이지 | 07_character_prompt.html |
-| 모드 / 주 앵커 | 교과서 / D 생활·현장: 주문서 칸, 계단 사진, 볼륨 손잡이, 건물 골조, 청구기호 |
+| 모드 / 주 앵커 | 교과서 / D 생활·현장: 주문서 자리, 계단 사진, 볼륨 손잡이, 건물 골조, 청구기호 |
 | 시즌 | 기본 |
 | 대결 | 다섯 장면 동안 외형을 더 잘 지키는 쪽 → 결과 F (초파리 승), 기준 시트 일치율 90.6% vs 65.6% (차이 25.0%p, 설명용 모형·시드 7) |
 | 새로 그릴 그림 | P1 1장(표지, 임시판 반영됨) · P2 2장 · P3 1장 |
@@ -13,7 +13,7 @@
 ## 1. 그림체와 고정 외형
 - 스타일: 16비트 RPG풍 픽셀아트, 굵은 어두운 외곽선, 2~3단계 명암
 - 캐릭터 고정 외형: 캐릭터 팩 `CHAR_lab4.md` 18-4
-- 장소: 밤의 연구실 안 '캐릭터 설계실' — 벽에 여섯 칸 설계도 보드, 카메라 삼각대, 소프트박스 조명
+- 장소: 밤의 연구실 안 '캐릭터 설계실' — 벽에 여섯 구역 설계도 보드, 카메라 삼각대, 소프트박스 조명
 - 장소 영어 묘사: *a character design room inside the same night lab world, a wall board divided into six colored blank slots, a small camera on a tripod and a softbox light, purple lab light spilling in from the left*
 
 ## 2. 필요한 그림 전체
@@ -23,7 +23,7 @@
 | 0 | cover_07 | L | 1920×1080 | 임시판 있음 (캐릭터 팩 합성) → 정식판 새로 (COVER_07) | P1 | 맨 위 글 표지 | 현재 임시판 |
 | 1 | thumb_07 | I | 600×400 | 있음 (cover_07 잘라냄) | P2 | 목차 카드 | — |
 | 2 | og_07 | K | 1200×630 | 있음 (cover_07 잘라냄) | P3 | 공유 미리보기 | — |
-| 3 | cut_07_lv2 | G | 960×540 | 새로 | P2 | ② 카메라 칸 컷: 계단 아래·위에서 찍는 조수 | 없음(컷 생략) |
+| 3 | cut_07_lv2 | G | 960×540 | 새로 | P2 | ② 카메라 자리 컷: 계단 아래·위에서 찍는 조수 | 없음(컷 생략) |
 | 4 | sc_07_outro | E | 1200×800 | 새로 | P2 | 아웃트로: 같은 얼굴 다섯 장이 걸린 벽 앞, 초파리 팔짱·주판봇 한숨 | 말풍선만 |
 | — | doc_think·doc_magic·doc_judge·doc_front | A | 192×192 | 재사용 | — | 히어로·왜·판정·아웃트로 | — |
 | — | asst_smile·asst_shock·asst_spark·asst_report | B | 180×220 | 재사용 | — | 조수 수식 상자·발표 | — |
@@ -71,7 +71,7 @@
 ```json
 {"page":"07_character_prompt","anchor":"D:design-room","season":"default","duel":{"result":"F","gap":0.25},
  "images":[
-  {"key":"cover_07","plate":"L","size":[1920,1080],"status":"temp-done","priority":"P1","slot":"cover","alt":"밤의 연구실에서 네 캐릭터가 여섯 칸 설계도 카드 앞에 선 표지"},
+  {"key":"cover_07","plate":"L","size":[1920,1080],"status":"temp-done","priority":"P1","slot":"cover","alt":"밤의 연구실에서 네 캐릭터가 여섯 구역 설계도 카드 앞에 선 표지"},
   {"key":"thumb_07","plate":"I","size":[600,400],"status":"done","priority":"P2","slot":"index-card"},
   {"key":"og_07","plate":"K","size":[1200,630],"status":"done","priority":"P3","slot":"og"},
   {"key":"cut_07_lv2","plate":"G","size":[960,540],"status":"new","priority":"P2","slot":"lv2"},

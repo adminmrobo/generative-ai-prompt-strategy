@@ -28,7 +28,7 @@
 ## 1. 그림체와 고정 외형
 - 스타일: SKILL 18-3 (16비트 RPG 픽셀아트, 굵은 외곽선, 2~3단계 명암)
 - 캐릭터 고정 외형: SKILL 18-4 표 그대로
-- 이 페이지 장소: 밤의 연구실 한쪽에 작은 카페 카운터(커피잔, 원두 병)와 쇼핑몰 MD 책상(옷걸이 랙, 쇼핑백, 원단 견본)이 마주 놓인 공간. 가운데 칠판에는 글자 없는 여덟 칸 주문 카드. 생물 앵커가 아니므로 현미경·초파리 해부 소품은 넣지 않는다.
+- 이 페이지 장소: 밤의 연구실 한쪽에 작은 카페 카운터(커피잔, 원두 병)와 쇼핑몰 MD 책상(옷걸이 랙, 쇼핑백, 원단 견본)이 마주 놓인 공간. 가운데 칠판에는 글자 없는 여덟 자리 주문 카드. 생물 앵커가 아니므로 현미경·초파리 해부 소품은 넣지 않는다.
 - 장소 영어 묘사: *a small cafe counter with a coffee cup and bean jars facing a fashion buyer's desk with a clothing rack, shopping bags and fabric swatches, both inside the same night lab world, a blank order card with eight colored empty slots pinned on a chalkboard between them, purple lab light spilling in from one side*
 
 ## 2. 필요한 그림 전체
@@ -39,12 +39,12 @@
 | 1 | sc_06_hero | E | 1200×800 | 새로 | P1 | 히어로 오른쪽 무대 | 캔버스 장면 |
 | 2 | doc_think | A | 192×192 | 공용·필요 | P1 | 히어로 대화창 | doc_front |
 | 3 | asst_smile | B | 180×220 | 공용 | — | 히어로, 등장인물 | — |
-| 4 | fly_point | C | 220×220 | 공용 | — | 히어로, ①칸 말풍선, 대결 전 | fly_clip |
+| 4 | fly_point | C | 220×220 | 공용 | — | 히어로, ①자리 말풍선, 대결 전 | fly_clip |
 | 5 | robo_coin | D | 180×200 | 공용 | — | 히어로, 대결 전 | robo_smile |
 | 6 | doc_front | A | 192×192 | 공용 | — | 등장인물, 아웃트로 | — |
 | 7 | fly_clip | C | 220×220 | 공용 | — | 등장인물 | — |
-| 8 | robo_smile | D | 180×200 | 공용 | — | 등장인물, ③칸 말풍선 | — |
-| 9 | doc_magic | A | 192×192 | 공용·필요 | P2 | ⑤칸 말풍선 (핵심 한 줄) | doc_front |
+| 8 | robo_smile | D | 180×200 | 공용 | — | 등장인물, ③자리 말풍선 | — |
+| 9 | doc_magic | A | 192×192 | 공용·필요 | P2 | ⑤자리 말풍선 (핵심 한 줄) | doc_front |
 | 10 | asst_ledger | B | 180×220 | 공용·필요 | P1 | 대결 숫자 발표, 꾸러미 섹션 | asst_firm |
 | 11 | doc_judge | A | 192×192 | 공용 | — | 대결 판정 | doc_front |
 | 12 | robo_happy | D | 180×200 | 공용 | — | 대결 후, 아웃트로 | robo_smile |
@@ -58,7 +58,7 @@
 
 ## 3. 새로 그릴 그림 상세
 
-### 3-1. `cover_06` — 여덟 칸 주문 카드 앞의 네 캐릭터
+### 3-1. `cover_06` — 여덟 자리 주문 카드 앞의 네 캐릭터
 상세와 Genspark 붙여 넣기 블록은 **COVER_06_prompt_startup.md**에 있다.
 
 ### 3-2. `sc_06_hero` — 카페 카운터와 MD 책상 사이의 작전 회의
@@ -68,10 +68,10 @@
 | 배경 | 그림 전체 |
 | 구도 | 왼쪽 카페 카운터 앞에 초파리 연구원(오른쪽을 봄), 오른쪽 MD 책상 옆에 주판봇(왼쪽을 봄), 가운데 뒤 칠판 앞에 박사, 오른쪽 앞에 조수. 중요한 것은 위쪽 62% 안에 |
 | 표정·몸짓 | 박사 doc_think(턱에 손), 초파리 fly_point(한쪽 겹눈 가늘게, 칠판 가리킴), 주판봇 robo_coin(주판알을 반짝 튕겨 보임), 조수 asst_ledger(줄무늬 장부와 펜) |
-| 소품 | 칠판의 여덟 칸 빈 주문 카드(파랑 2칸·분홍 4칸·초록 2칸, 글자 없음), 김이 나는 커피잔, 쇼핑백과 옷걸이 랙 |
+| 소품 | 칠판의 여덟 장의 빈 주문 카드(파랑 2자리·분홍 4자리·초록 2자리, 글자 없음), 김이 나는 커피잔, 쇼핑백과 옷걸이 랙 |
 | 빛·분위기 | 밤의 보라 조명, 칠판 카드에 따뜻한 노란 빛이 모임, 시험관 선반의 분홍·초록 작은 빛 |
 | 피할 것 | 승패 암시(결과 전 장면), 칠판·장부·쇼핑백의 글자와 로고, 실제 카페·패션 브랜드, 현미경 |
-| 대체 글 (alt) | 카페 카운터와 쇼핑몰 책상 사이, 여덟 칸 빈 주문 카드가 붙은 칠판을 네 캐릭터가 바라보는 연구실 장면 |
+| 대체 글 (alt) | 카페 카운터와 쇼핑몰 책상 사이, 여덟 장의 빈 주문 카드가 붙은 칠판을 네 캐릭터가 바라보는 연구실 장면 |
 | 대신 쓰는 그림 | 캔버스 장면 |
 
 **프롬프트 (복사해서 사용)**
@@ -125,8 +125,8 @@
   "season": "default",
   "duel": {"result": "R", "gap": 0.60},
   "images": [
-    {"key":"cover_06","plate":"L","size":[1920,1080],"status":"redo","note":"Money-Robo가 그려진 표지라 내림. 임시 표지(캐릭터 팩 합성) 사용 중","priority":"P1","slot":"cover","fallback":"canvas-pixel-four","alt":"밤의 연구실에서 네 캐릭터가 카페 카운터와 쇼핑몰 책상 사이의 여덟 칸 빈 주문 카드를 바라보는 표지"},
-    {"key":"sc_06_hero","plate":"E","size":[1200,800],"status":"new","priority":"P1","slot":"hero-stage","fallback":"canvas-scene","alt":"카페 카운터와 쇼핑몰 책상 사이, 여덟 칸 빈 주문 카드가 붙은 칠판을 네 캐릭터가 바라보는 연구실 장면"},
+    {"key":"cover_06","plate":"L","size":[1920,1080],"status":"redo","note":"Money-Robo가 그려진 표지라 내림. 임시 표지(캐릭터 팩 합성) 사용 중","priority":"P1","slot":"cover","fallback":"canvas-pixel-four","alt":"밤의 연구실에서 네 캐릭터가 카페 카운터와 쇼핑몰 책상 사이의 여덟 장의 빈 주문 카드를 바라보는 표지"},
+    {"key":"sc_06_hero","plate":"E","size":[1200,800],"status":"new","priority":"P1","slot":"hero-stage","fallback":"canvas-scene","alt":"카페 카운터와 쇼핑몰 책상 사이, 여덟 장의 빈 주문 카드가 붙은 칠판을 네 캐릭터가 바라보는 연구실 장면"},
     {"key":"doc_think","plate":"A","size":[192,192],"status":"shared-needed","priority":"P1","slot":"hero-dialog","fallback":"doc_front","alt":""},
     {"key":"doc_magic","plate":"A","size":[192,192],"status":"shared-needed","priority":"P2","slot":"lv5-say","fallback":"doc_front","alt":""},
     {"key":"asst_ledger","plate":"B","size":[180,220],"status":"shared-needed","priority":"P1","slot":"duel-after","fallback":"asst_firm","alt":""},

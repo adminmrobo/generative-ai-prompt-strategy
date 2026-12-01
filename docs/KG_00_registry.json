@@ -1,1604 +1,854 @@
 {
- "version": "0.3",
- "created": "2026-11-01",
- "note": "05번 페이지가 첫 등록, 06번 페이지를 합침 (2026-11-03). 다른 시리즈 등록부가 있으면 합칠 것. 07번 페이지를 합침 (2026-11-10).",
- "ids": [
-  {
-   "id": "lab:concept/prompt-engineering",
-   "type": "Concept",
-   "ko": "프롬프트 설계",
-   "en": "prompt engineering",
-   "pages": [
-    "05",
-    "06"
-   ]
-  },
-  {
-   "id": "lab:concept/hypothesis-validation",
-   "type": "Concept",
-   "ko": "아이디어 검증",
-   "en": "idea validation",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:concept/parallel-testing",
-   "type": "Concept",
-   "ko": "병렬 가벼운 검증",
-   "en": "parallel lightweight testing",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:concept/decision-quality",
-   "type": "Concept",
-   "ko": "의사결정 품질",
-   "en": "decision quality",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:concept/mvp",
-   "type": "Concept",
-   "ko": "최소 기능 제품",
-   "en": "minimum viable product",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:concept/product-market-fit",
-   "type": "Concept",
-   "ko": "제품-시장 적합도",
-   "en": "product-market fit",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:method/five-stage-flow",
-   "type": "Method",
-   "ko": "5단계 흐름",
-   "en": "five-stage flow",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:task/market-analysis",
-   "type": "Task",
-   "ko": "시장 분석",
-   "en": "market analysis",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:task/kpi-design",
-   "type": "Task",
-   "ko": "KPI 설계",
-   "en": "KPI design",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:task/pnl-simulation",
-   "type": "Task",
-   "ko": "손익 시뮬레이션",
-   "en": "P&L simulation",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:task/branding",
-   "type": "Task",
-   "ko": "브랜딩 액션",
-   "en": "branding action",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:concept/conversion-funnel",
-   "type": "Concept",
-   "ko": "전환 퍼널",
-   "en": "conversion funnel",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:metric/checkout-conversion",
-   "type": "Metric",
-   "ko": "결제 전환율",
-   "en": "checkout conversion rate",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:metric/repurchase-rate",
-   "type": "Metric",
-   "ko": "재구매율",
-   "en": "repurchase rate",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:metric/aov",
-   "type": "Metric",
-   "ko": "객단가",
-   "en": "average order value",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:metric/return-rate",
-   "type": "Metric",
-   "ko": "반품률",
-   "en": "return rate",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:metric/ad-efficiency",
-   "type": "Metric",
-   "ko": "광고비 효율",
-   "en": "advertising efficiency",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:concept/sensitivity",
-   "type": "Concept",
-   "ko": "민감도",
-   "en": "sensitivity",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:concept/ltv",
-   "type": "Concept",
-   "ko": "고객 생애 가치",
-   "en": "customer lifetime value",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:concept/margin",
-   "type": "Concept",
-   "ko": "마진율",
-   "en": "margin rate",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:method/cafe-seven-steps",
-   "type": "Method",
-   "ko": "카페 7단계 분석",
-   "en": "cafe seven-step analysis",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:metric/capture-rate",
-   "type": "Metric",
-   "ko": "유입률",
-   "en": "capture rate",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:metric/seat-turnover",
-   "type": "Metric",
-   "ko": "좌석 회전율",
-   "en": "seat turnover",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:concept/break-even",
-   "type": "Concept",
-   "ko": "손익분기점",
-   "en": "break-even point",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:concept/fixed-variable-cost",
-   "type": "Concept",
-   "ko": "고정비·변동비",
-   "en": "fixed and variable costs",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:concept/scenario-range",
-   "type": "Concept",
-   "ko": "시나리오 폭",
-   "en": "scenario range",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:concept/go-redesign-stop",
-   "type": "Concept",
-   "ko": "진행·재설계·중지",
-   "en": "go / redesign / stop",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:method/rtp-ask-fc",
-   "type": "Method",
-   "ko": "RTP-ASK-FC",
-   "en": "RTP-ASK-FC prompt frame",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:term/role",
-   "type": "Term",
-   "ko": "역할(R)",
-   "en": "role",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:term/context",
-   "type": "Term",
-   "ko": "맥락(C)",
-   "en": "context",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:term/task",
-   "type": "Term",
-   "ko": "과업(T)",
-   "en": "task",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:term/purpose",
-   "type": "Term",
-   "ko": "목적(P)",
-   "en": "purpose",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:term/audience",
-   "type": "Term",
-   "ko": "청중(A)",
-   "en": "audience",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:term/style",
-   "type": "Term",
-   "ko": "스타일(S)",
-   "en": "style",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:term/format",
-   "type": "Term",
-   "ko": "형식(F)",
-   "en": "format",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:term/knowledge",
-   "type": "Term",
-   "ko": "지식(K)",
-   "en": "knowledge",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:method/problem-decomposition",
-   "type": "Method",
-   "ko": "문제 분해 7단계",
-   "en": "problem decomposition",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:method/brand-asset-process",
-   "type": "Method",
-   "ko": "브랜딩 자산 5단계",
-   "en": "brand asset process",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:concept/style-guide",
-   "type": "Concept",
-   "ko": "브랜드 스타일 가이드",
-   "en": "brand style guide",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:limitation/where-it-leaks",
-   "type": "Limitation",
-   "ko": "흐름만으로는 어디서 새는지 모른다",
-   "en": "flow alone hides where value leaks",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:limitation/physical-capacity",
-   "type": "Limitation",
-   "ko": "온라인 퍼널은 입지·좌석 같은 물리 제약을 못 담는다",
-   "en": "funnels ignore physical capacity",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:limitation/vague-question",
-   "type": "Limitation",
-   "ko": "질문이 흐리면 가정도 흐려진다",
-   "en": "vague questions give vague assumptions",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:limitation/one-shot",
-   "type": "Limitation",
-   "ko": "한 줄 프롬프트로 큰 문제를 한 번에 풀 수 없다",
-   "en": "one prompt cannot solve a big problem at once",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:limitation/output-is-hypothesis",
-   "type": "Limitation",
-   "ko": "AI 출력은 결론이 아니라 가설이다",
-   "en": "AI output is a hypothesis, not a verdict",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:claim/5-10x",
-   "type": "Claim",
-   "ko": "같은 시간·비용으로 5~10배 많은 콘셉트를 검증",
-   "en": "5-10x more concepts tested",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:claim/funnel-six",
-   "type": "Claim",
-   "ko": "패션몰 전환 퍼널은 여섯 단계",
-   "en": "six-stage fashion funnel",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:claim/cafe-revenue",
-   "type": "Claim",
-   "ko": "예시 월 매출 6,500원 × 80명 × 26일 ≈ 1,352만원",
-   "en": "example monthly revenue",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:claim/cafe-profit",
-   "type": "Claim",
-   "ko": "평균 시나리오 월 손익 100~300만원(교안 추정)",
-   "en": "handout profit estimate",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:claim/eight-elements",
-   "type": "Claim",
-   "ko": "프롬프트 설계 요소는 여덟 가지",
-   "en": "eight prompt elements",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:claim/three-outcomes",
-   "type": "Claim",
-   "ko": "카페 분석의 결론은 진행·재설계·중지 셋 중 하나",
-   "en": "three outcomes",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:question/core",
-   "type": "Question",
-   "ko": "프롬프트 한 줄로 창업 아이디어를 숫자로 시험할 수 있을까?",
-   "en": "core question",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:question/duel",
-   "type": "Question",
-   "ko": "같은 월 500만원, 광고에 쓸까 결제 마찰을 줄이는 데 쓸까?",
-   "en": "duel question",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:question/ltv-horizon",
-   "type": "Question",
-   "ko": "재구매의 누적 가치는 몇 달 기준으로 봐야 하나?",
-   "en": "LTV horizon",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:question/real-data",
-   "type": "Question",
-   "ko": "예시값 대신 실제 상권 데이터를 넣으면 결론이 바뀔까?",
-   "en": "real data check",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:analogy/leaky-ledger",
-   "type": "Analogy",
-   "ko": "새는 장부 칸",
-   "en": "leaky ledger",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:analogy/seat-coin",
-   "type": "Analogy",
-   "ko": "하루에 여러 번 돈을 버는 좌석",
-   "en": "seat as a coin slot",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:analogy/order-form",
-   "type": "Analogy",
-   "ko": "주문서 빈칸",
-   "en": "order form blanks",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:analogy/portfolio",
-   "type": "Analogy",
-   "ko": "작게 여러 곳에 걸어 보기",
-   "en": "small bets",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:work/handout-ch5",
-   "type": "Work",
-   "ko": "제5장 프롬프트 엔지니어링 활용 — 창업 업종분석(교안)",
-   "en": "Chapter 5 handout",
-   "pages": [
-    "05"
-   ]
-  },
-  {
-   "id": "lab:concept/rtpaskfc",
-   "type": "Concept",
-   "ko": "R·T·P·A·S·K·F·C 프레임워크",
-   "en": "eight prompt elements",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:method/one-line-prompt",
-   "type": "Method",
-   "ko": "한 줄 프롬프트",
-   "en": "one-line prompt",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:concept/role-prompting",
-   "type": "Concept",
-   "ko": "역할 설정 (R)",
-   "en": "role prompting",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:concept/task-goal",
-   "type": "Concept",
-   "ko": "과업·목표 (T)",
-   "en": "task and goal",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:concept/smart-goal",
-   "type": "Concept",
-   "ko": "SMART 목표",
-   "en": "SMART goal",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:concept/policy",
-   "type": "Concept",
-   "ko": "정책 (P)",
-   "en": "policy",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:concept/audience-persona",
-   "type": "Concept",
-   "ko": "대상·페르소나 (A)",
-   "en": "audience persona",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:concept/style-tone",
-   "type": "Concept",
-   "ko": "말투 (S)",
-   "en": "style and tone",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:concept/knowledge-injection",
-   "type": "Concept",
-   "ko": "지식 주입 (K)",
-   "en": "knowledge injection",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:concept/output-format",
-   "type": "Concept",
-   "ko": "형식 (F)",
-   "en": "output format",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:concept/constraints",
-   "type": "Concept",
-   "ko": "제약 (C)",
-   "en": "constraints",
-   "pages": [
-    "06",
-    "07"
-   ]
-  },
-  {
-   "id": "lab:method/eight-bone-prompt",
-   "type": "Method",
-   "ko": "8요소 프롬프트",
-   "en": "eight-element prompt",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:method/multi-perspective",
-   "type": "Method",
-   "ko": "다중 관점",
-   "en": "multi-perspective prompting",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:method/self-consistency",
-   "type": "Method",
-   "ko": "자기일관성",
-   "en": "self-consistency",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:method/sampling-vote",
-   "type": "Method",
-   "ko": "샘플링 투표",
-   "en": "sampling and self-scoring vote",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:method/react",
-   "type": "Method",
-   "ko": "REACT (ReAct)",
-   "en": "ReAct",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:method/expert-roleplay",
-   "type": "Method",
-   "ko": "전문가 역할극",
-   "en": "multi-expert role-play",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:method/rag",
-   "type": "Method",
-   "ko": "RAG (검색 증강 생성)",
-   "en": "retrieval-augmented generation",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:method/tree-of-thoughts",
-   "type": "Method",
-   "ko": "생각트리",
-   "en": "ThinkTree / tree of thoughts",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:method/min-max-staging",
-   "type": "Method",
-   "ko": "최소-최대 접근",
-   "en": "minimum-to-maximum staging",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:method/least-to-most",
-   "type": "Method",
-   "ko": "Least-to-Most 프롬프팅",
-   "en": "least-to-most prompting",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:method/reflexion",
-   "type": "Method",
-   "ko": "Reflexion",
-   "en": "Reflexion",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:concept/brand-identity",
-   "type": "Concept",
-   "ko": "브랜드 아이덴티티 8단계",
-   "en": "brand identity process",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:concept/compliance",
-   "type": "Concept",
-   "ko": "컴플라이언스",
-   "en": "compliance",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:limitation/generic-answer",
-   "type": "Limitation",
-   "ko": "누구에게나 맞는 뻔한 답",
-   "en": "generic answer",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:limitation/no-context",
-   "type": "Limitation",
-   "ko": "우리 가게 사정을 모른다",
-   "en": "missing business context",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:limitation/unbounded-ideal",
-   "type": "Limitation",
-   "ko": "모양이 제각각, 예산 초과",
-   "en": "unbounded ideal plan",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:limitation/single-pass",
-   "type": "Limitation",
-   "ko": "한 번의 답",
-   "en": "single-pass answer",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:limitation/needs-human-check",
-   "type": "Limitation",
-   "ko": "사실·법적 확인은 사람 몫",
-   "en": "needs human verification",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:task/cafe-startup",
-   "type": "Task",
-   "ko": "카페 창업 계획",
-   "en": "cafe startup planning",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:task/fashion-mall-launch",
-   "type": "Task",
-   "ko": "패션 쇼핑몰 론칭",
-   "en": "fashion e-commerce launch",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:task/pricing",
-   "type": "Task",
-   "ko": "가격 책정",
-   "en": "pricing",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:task/brand-naming",
-   "type": "Task",
-   "ko": "브랜드 네이밍",
-   "en": "brand naming",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:metric/requirement-hit-rate",
-   "type": "Metric",
-   "ko": "요구 조건 적중률",
-   "en": "requirement hit rate",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:metric/daily-sales",
-   "type": "Metric",
-   "ko": "일 매출",
-   "en": "daily sales",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:metric/weighted-score",
-   "type": "Metric",
-   "ko": "가중 총점",
-   "en": "weighted score",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:claim/role-raises-expertise",
-   "type": "Claim",
-   "ko": "구체적 경력을 준 역할 설정이 답의 전문성을 끌어올린다 (교재의 주장)",
-   "en": "specific role raises answer expertise (textbook claim)",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:claim/no-constraint-ideal",
-   "type": "Claim",
-   "ko": "제약이 없으면 AI는 이상적인 답만 내놓는다 (교재의 주장)",
-   "en": "without constraints AI gives idealized answers (textbook claim)",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:claim/naming-scores",
-   "type": "Claim",
-   "ko": "교재 예시 채점: A 89점 · C 86점 · B 78점",
-   "en": "textbook example scores A 89, C 86, B 78",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:claim/price-range",
-   "type": "Claim",
-   "ko": "세 접근 통합 추천가 6,800~7,500원 (교재 예시)",
-   "en": "integrated price 6,800–7,500 KRW (textbook example)",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:claim/segment-stay",
-   "type": "Claim",
-   "ko": "대학가 세그먼트 체류 시간: 학생 1.5시간 · 직장인 30분~1시간 · 주민 2시간 이상 (교재 예시)",
-   "en": "segment stay times (textbook example)",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:claim/react-interleave",
-   "type": "Claim",
-   "ko": "ReAct는 추론 흔적과 행동을 번갈아 생성한다",
-   "en": "ReAct interleaves reasoning traces and actions",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:claim/self-consistency-vote",
-   "type": "Claim",
-   "ko": "Self-Consistency는 여러 추론 경로를 뽑아 가장 일관된 답을 고른다",
-   "en": "self-consistency samples diverse reasoning paths and picks the most consistent answer",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:claim/rag-retrieve",
-   "type": "Claim",
-   "ko": "RAG는 검색한 문서를 생성에 함께 쓴다",
-   "en": "RAG conditions generation on retrieved documents",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:claim/tot-search",
-   "type": "Claim",
-   "ko": "Tree of Thoughts는 생각의 갈래를 탐색하고 평가한다",
-   "en": "tree of thoughts explores and evaluates branches of thought",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:claim/l2m-decompose",
-   "type": "Claim",
-   "ko": "Least-to-Most는 문제를 하위 문제로 나눠 차례로 푼다",
-   "en": "least-to-most decomposes into subproblems solved in sequence",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:claim/reflexion-reflect",
-   "type": "Claim",
-   "ko": "Reflexion은 언어로 된 성찰을 기억해 다음 시도를 고친다",
-   "en": "reflexion uses verbal self-reflection to improve later trials",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:analogy/order-slip",
-   "type": "Analogy",
-   "ko": "주문서 ↔ 프롬프트",
-   "en": "order slip ↔ prompt",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:analogy/new-parttimer",
-   "type": "Analogy",
-   "ko": "새 아르바이트생 ↔ 한 줄 프롬프트",
-   "en": "new part-timer ↔ one-line prompt",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:analogy/meeting",
-   "type": "Analogy",
-   "ko": "회의 ↔ 고급 기법",
-   "en": "business meeting ↔ advanced prompting",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:question/prompt-usefulness",
-   "type": "Question",
-   "ko": "같은 AI에게 같은 일을 시키는데 왜 답의 쓸모가 달라질까?",
-   "en": "why do prompts for the same task differ in usefulness?",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:question/one-line-enough",
-   "type": "Question",
-   "ko": "카페 창업 계획, 한 줄 프롬프트로 충분할까?",
-   "en": "is a one-line prompt enough for a cafe startup plan?",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:question/fig66",
-   "type": "Question",
-   "ko": "교재 그림 6-6(제약 전후 +35%)의 수치 출처는? (원문 확인 필요)",
-   "en": "source of the figure 6-6 numbers?",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:question/min-max-name",
-   "type": "Question",
-   "ko": "\"최소-최대 접근\"은 어떤 문헌 기법을 가리키나? (원문 확인 필요)",
-   "en": "which published technique does min-max staging refer to?",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:question/react-figure",
-   "type": "Question",
-   "ko": "교재 그림 6-8의 도식(목표·아이디어·실행·성과)과 캡션(생각·행동·관찰)이 다른 이유는?",
-   "en": "figure 6-8 diagram vs caption mismatch",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:sim/prompt-builder",
-   "type": "Simulation",
-   "ko": "프롬프트 조립기",
-   "en": "prompt builder",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:sim/smart-checker",
-   "type": "Simulation",
-   "ko": "SMART 판정기",
-   "en": "SMART checker",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:sim/segment-swap",
-   "type": "Simulation",
-   "ko": "세그먼트 바꿔 끼우기",
-   "en": "segment swap",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:sim/budget-constraint",
-   "type": "Simulation",
-   "ko": "예산 제약 실험",
-   "en": "budget constraint",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:sim/naming-weights",
-   "type": "Simulation",
-   "ko": "네이밍 가중치 채점",
-   "en": "naming weights",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:sim/price-blend",
-   "type": "Simulation",
-   "ko": "가격 세 접근 합치기",
-   "en": "price blend",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:sim/react-cycles",
-   "type": "Simulation",
-   "ko": "REACT 세 바퀴",
-   "en": "ReAct cycles",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:sim/duel",
-   "type": "Simulation",
-   "ko": "한 줄 vs 8요소 대결",
-   "en": "one-line vs eight-element duel",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:work/textbook2026genai6",
-   "type": "Work",
-   "ko": "교재 『생성형AI활용전략』 프롬프트 엔지니어링 활용 장",
-   "en": "textbook2026genai6",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:work/yao2023react",
-   "type": "Work",
-   "ko": "Yao 외 2023, ReAct",
-   "en": "yao2023react",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:work/wang2023selfconsistency",
-   "type": "Work",
-   "ko": "Wang 외 2023, Self-Consistency",
-   "en": "wang2023selfconsistency",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:work/lewis2020retrieval",
-   "type": "Work",
-   "ko": "Lewis 외 2020, RAG",
-   "en": "lewis2020retrieval",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:work/yao2023tree",
-   "type": "Work",
-   "ko": "Yao 외 2023, Tree of Thoughts",
-   "en": "yao2023tree",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:work/zhou2023least",
-   "type": "Work",
-   "ko": "Zhou 외 2023, Least-to-Most",
-   "en": "zhou2023least",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:work/shinn2023reflexion",
-   "type": "Work",
-   "ko": "Shinn 외 2023, Reflexion",
-   "en": "shinn2023reflexion",
-   "pages": [
-    "06"
-   ]
-  },
-  {
-   "id": "lab:method/six-element-prompt",
-   "type": "Method",
-   "ko": "6요소 프롬프트",
-   "en": "six-element prompt structure",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:method/camera-angle-control",
-   "type": "Method",
-   "ko": "시점·앵글 지정",
-   "en": "viewpoint and camera angle control",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:method/percent-expression",
-   "type": "Method",
-   "ko": "퍼센트 표정 제어",
-   "en": "percent-based expression control",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:method/rtsc-mascot",
-   "type": "Method",
-   "ko": "R-T-S-C 마스코트 설계",
-   "en": "Role-Target-Style-Constraint mascot framework",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:method/stickman",
-   "type": "Method",
-   "ko": "스틱맨 먼저 그리기",
-   "en": "stickman-first animation",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:method/asset-spec",
-   "type": "Method",
-   "ko": "사양서·파일 이름 규칙",
-   "en": "asset specification and naming",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:method/github-docs",
-   "type": "Method",
-   "ko": "GitHub 작업 기록",
-   "en": "GitHub-based asset documentation",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:limitation/l1",
-   "type": "Limitation",
-   "ko": "한 장은 되지만 각도의 왜곡을 말로만 지시함",
-   "en": "angle distortion is not predicted",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:limitation/l2",
-   "type": "Limitation",
-   "ko": "얼굴이 정해져도 감정이 비어 있음",
-   "en": "expression left unspecified",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:limitation/l3",
-   "type": "Limitation",
-   "ko": "표정은 되지만 쓰임새(브랜드)와 움직임이 없음",
-   "en": "no role or motion",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:limitation/l4",
-   "type": "Limitation",
-   "ko": "결과물이 늘면 파일과 설정이 흩어짐",
-   "en": "assets scatter as they grow",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:limitation/l5",
-   "type": "Limitation",
-   "ko": "기록 체계가 있어도 생성 결과는 매번 조금씩 다름",
-   "en": "generation still varies",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:concept/prompt",
-   "type": "Concept",
-   "ko": "프롬프트",
-   "en": "prompt",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:concept/consistency",
-   "type": "Concept",
-   "ko": "캐릭터 일관성",
-   "en": "character consistency",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:concept/multimodal-prompt",
-   "type": "Concept",
-   "ko": "멀티모달 프롬프트",
-   "en": "multimodal prompt",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:concept/normalization",
-   "type": "Concept",
-   "ko": "정규화 출력",
-   "en": "normalized output",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:concept/pov",
-   "type": "Concept",
-   "ko": "시점(POV)",
-   "en": "point of view",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:concept/high-angle",
-   "type": "Concept",
-   "ko": "하이앵글",
-   "en": "high angle",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:concept/low-angle",
-   "type": "Concept",
-   "ko": "로우앵글",
-   "en": "low angle",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:concept/perspective",
-   "type": "Concept",
-   "ko": "원근",
-   "en": "perspective",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:concept/shot-type",
-   "type": "Concept",
-   "ko": "샷 타입",
-   "en": "shot type",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:concept/dutch-angle",
-   "type": "Concept",
-   "ko": "더치 앵글",
-   "en": "dutch angle",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:concept/emotion-sheet",
-   "type": "Concept",
-   "ko": "감정 시트",
-   "en": "emotion sheet",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:concept/three-point-lighting",
-   "type": "Concept",
-   "ko": "3점 조명",
-   "en": "three-point lighting",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:concept/color-temperature",
-   "type": "Concept",
-   "ko": "색온도",
-   "en": "color temperature",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:concept/lighting-ratio",
-   "type": "Concept",
-   "ko": "조명비",
-   "en": "lighting ratio",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:concept/keypose",
-   "type": "Concept",
-   "ko": "키포즈",
-   "en": "key pose",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:concept/inbetween",
-   "type": "Concept",
-   "ko": "중간동작",
-   "en": "in-between",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:concept/loop",
-   "type": "Concept",
-   "ko": "루프 애니메이션",
-   "en": "loop animation",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:concept/json-schema",
-   "type": "Concept",
-   "ko": "스키마",
-   "en": "schema",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:concept/lod",
-   "type": "Concept",
-   "ko": "LOD",
-   "en": "level of detail",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:concept/pbr",
-   "type": "Concept",
-   "ko": "PBR 재질",
-   "en": "physically based rendering material",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:concept/commit",
-   "type": "Concept",
-   "ko": "커밋",
-   "en": "commit",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:concept/pull-request",
-   "type": "Concept",
-   "ko": "PR(풀 리퀘스트)",
-   "en": "pull request",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:method/pinned-block",
-   "type": "Method",
-   "ko": "고정 블록 + 한 칸 수정",
-   "en": "fixed identity block with single-slot edit",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:method/rewrite-each",
-   "type": "Method",
-   "ko": "매 장면 새로 쓰기",
-   "en": "rewrite the whole prompt each scene",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:metric/attribute-match",
-   "type": "Metric",
-   "ko": "기준 시트 일치율",
-   "en": "attribute match rate",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:question/core-07",
-   "type": "Question",
-   "ko": "같은 캐릭터를 장면마다 똑같이 그리려면 무엇을 고정해야 할까?",
-   "en": "what must be fixed to keep a character consistent?",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:question/duel-07",
-   "type": "Question",
-   "ko": "다섯 장면 동안 외형을 더 잘 지키는 쪽은?",
-   "en": "which strategy keeps the look across five scenes?",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:question/percent-meaning",
-   "type": "Question",
-   "ko": "'미소 8%'를 모델이 정확히 재는가?",
-   "en": "do models measure 'smile 8%' exactly?",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:sim/sim-builder",
-   "type": "Simulation",
-   "ko": "6요소 조립기",
-   "en": "sim-builder",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:sim/sim-camera",
-   "type": "Simulation",
-   "ko": "카메라 높이 실험",
-   "en": "sim-camera",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:sim/sim-face",
-   "type": "Simulation",
-   "ko": "표정·조명 실험",
-   "en": "sim-face",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:sim/sim-loop",
-   "type": "Simulation",
-   "ko": "스틱맨 루프 실험",
-   "en": "sim-loop",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:sim/sim-naming",
-   "type": "Simulation",
-   "ko": "파일 이름·형식 검사",
-   "en": "sim-naming",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:sim/sim-duel",
-   "type": "Simulation",
-   "ko": "다섯 장면 대결",
-   "en": "sim-duel",
-   "pages": [
-    "07"
-   ]
-  },
-  {
-   "id": "lab:work/genai-strategy-ch07",
-   "type": "Work",
-   "ko": "생성형AI활용전략 교안 · 캐릭터 디자인을 위한 프롬프트",
-   "en": "Generative AI Strategy lecture notes: Prompts for Character Design",
-   "pages": [
-    "07"
+ "version": "1.0",
+ "created": "2026-12-01",
+ "note": "생성형 AI 활용 전략 9장 통합 개편(흰 배경·비전공자판). 각 페이지의 #kg-raw를 모은 등록부.",
+ "pages": [
+  {
+   "no": "01",
+   "file": "01_how_genai_works.html",
+   "slug": "genai-strategy-01-how-genai-works",
+   "title": "AI는 글을 어떻게 읽고 쓰나 — 생성형 AI의 개념과 작동 원리",
+   "terms": [
+    {
+     "id": "lab:concept/genai-strategy-01-how-genai-works/0",
+     "ko": "토큰화",
+     "def": "문장을 계산 가능한 조각으로 자르는 일",
+     "anchor": "lv1"
+    },
+    {
+     "id": "lab:concept/genai-strategy-01-how-genai-works/1",
+     "ko": "숫자 ID",
+     "def": "토큰마다 붙는 번호. 뜻은 없음",
+     "anchor": "lv1"
+    },
+    {
+     "id": "lab:concept/genai-strategy-01-how-genai-works/2",
+     "ko": "임베딩",
+     "def": "토큰을 의미 좌표로 바꾸는 일",
+     "anchor": "lv2"
+    },
+    {
+     "id": "lab:concept/genai-strategy-01-how-genai-works/3",
+     "ko": "맥락",
+     "def": "앞뒤 말. 같은 낱말의 뜻을 바꿈",
+     "anchor": "lv2"
+    },
+    {
+     "id": "lab:concept/genai-strategy-01-how-genai-works/4",
+     "ko": "패턴 학습",
+     "def": "규칙 대신 예시에서 구분법을 배움",
+     "anchor": "lv3"
+    },
+    {
+     "id": "lab:concept/genai-strategy-01-how-genai-works/5",
+     "ko": "규칙 기반 프로그래밍",
+     "def": "사람이 쓴 규칙대로 실행",
+     "anchor": "lv3"
+    },
+    {
+     "id": "lab:concept/genai-strategy-01-how-genai-works/6",
+     "ko": "다음 토큰 예측",
+     "def": "후보 확률로 한 낱말씩 이어 쓰기",
+     "anchor": "lv4"
+    },
+    {
+     "id": "lab:concept/genai-strategy-01-how-genai-works/7",
+     "ko": "소프트맥스",
+     "def": "점수를 합 100%의 확률로 바꾸는 계산",
+     "anchor": "lv4"
+    },
+    {
+     "id": "lab:concept/genai-strategy-01-how-genai-works/8",
+     "ko": "온도",
+     "def": "다음 낱말 고르기의 무작위성",
+     "anchor": "lv4"
+    },
+    {
+     "id": "lab:concept/genai-strategy-01-how-genai-works/9",
+     "ko": "환각",
+     "def": "그럴듯하지만 사실이 아닌 생성",
+     "anchor": "lv4"
+    },
+    {
+     "id": "lab:concept/genai-strategy-01-how-genai-works/10",
+     "ko": "RPA",
+     "def": "정해진 순서의 반복 작업 자동화",
+     "anchor": "lv5"
+    },
+    {
+     "id": "lab:concept/genai-strategy-01-how-genai-works/11",
+     "ko": "트랜스포머",
+     "def": "LLM의 기본 뼈대 구조",
+     "anchor": "lv6"
+    },
+    {
+     "id": "lab:concept/genai-strategy-01-how-genai-works/12",
+     "ko": "어텐션",
+     "def": "중요한 낱말에 비중을 두는 장치",
+     "anchor": "lv6"
+    }
+   ],
+   "path": [
+    "토큰화",
+    "임베딩",
+    "패턴 학습",
+    "다음 토큰 예측",
+    "어텐션",
+    "프롬프트 설계(2장)"
+   ]
+  },
+  {
+   "no": "02",
+   "file": "02_prompt_basics.html",
+   "slug": "genai-strategy-02-prompt-basics",
+   "title": "AI에게 일을 맡기는 대본 쓰기 — 프롬프트 엔지니어링의 이해와 개념",
+   "terms": [
+    {
+     "id": "lab:concept/genai-strategy-02-prompt-basics/0",
+     "ko": "프롬프트 엔지니어링",
+     "def": "역할·상황·형식을 정해 원하는 답을 얻는 설계",
+     "anchor": "lv1"
+    },
+    {
+     "id": "lab:concept/genai-strategy-02-prompt-basics/1",
+     "ko": "목적·맥락·형식",
+     "def": "프롬프트의 세 뼈대",
+     "anchor": "lv1"
+    },
+    {
+     "id": "lab:concept/genai-strategy-02-prompt-basics/2",
+     "ko": "비결정적 응답",
+     "def": "같은 입력에도 결과가 달라지는 성질",
+     "anchor": "lv2"
+    },
+    {
+     "id": "lab:concept/genai-strategy-02-prompt-basics/3",
+     "ko": "변수·함수·조건·반복 비유",
+     "def": "코드 구조를 빌린 프롬프트 쓰기",
+     "anchor": "lv2"
+    },
+    {
+     "id": "lab:concept/genai-strategy-02-prompt-basics/4",
+     "ko": "인컨텍스트 러닝",
+     "def": "대화 안의 예시로 바로 따라 하기",
+     "anchor": "lv3"
+    },
+    {
+     "id": "lab:concept/genai-strategy-02-prompt-basics/5",
+     "ko": "퓨샷",
+     "def": "예시 몇 개 보여 주기",
+     "anchor": "lv3"
+    },
+    {
+     "id": "lab:concept/genai-strategy-02-prompt-basics/6",
+     "ko": "미세조정",
+     "def": "모델 자체를 추가 훈련",
+     "anchor": "lv3"
+    },
+    {
+     "id": "lab:concept/genai-strategy-02-prompt-basics/7",
+     "ko": "다섯 가지 규칙",
+     "def": "구체·명확·맥락·형식·일관",
+     "anchor": "lv4"
+    },
+    {
+     "id": "lab:concept/genai-strategy-02-prompt-basics/8",
+     "ko": "개선 루프",
+     "def": "초안→진단→수정→비교",
+     "anchor": "lv5"
+    },
+    {
+     "id": "lab:concept/genai-strategy-02-prompt-basics/9",
+     "ko": "문제 쪼개기",
+     "def": "큰 일을 작은 질문으로",
+     "anchor": "lv5"
+    },
+    {
+     "id": "lab:concept/genai-strategy-02-prompt-basics/10",
+     "ko": "최종 점검표",
+     "def": "보내기 전 4항목",
+     "anchor": "lv6"
+    }
+   ],
+   "path": [
+    "다음 토큰 예측(1장)",
+    "목적·맥락·형식",
+    "퓨샷",
+    "다섯 가지 규칙",
+    "개선 루프",
+    "핵심 기법(3장)"
+   ]
+  },
+  {
+   "no": "03",
+   "file": "03_prompt_techniques.html",
+   "slug": "genai-strategy-03-prompt-techniques",
+   "title": "프롬프트 기법 도구함 — 프롬프트 엔지니어링 핵심 기법",
+   "terms": [
+    {
+     "id": "lab:concept/genai-strategy-03-prompt-techniques/0",
+     "ko": "검증 가능성",
+     "def": "결과를 평가할 기준을 함께 적는 특징",
+     "anchor": "lv1"
+    },
+    {
+     "id": "lab:concept/genai-strategy-03-prompt-techniques/1",
+     "ko": "제로샷",
+     "def": "예시 없이 요청",
+     "anchor": "lv2"
+    },
+    {
+     "id": "lab:concept/genai-strategy-03-prompt-techniques/2",
+     "ko": "원샷",
+     "def": "예시 하나로 기준점",
+     "anchor": "lv2"
+    },
+    {
+     "id": "lab:concept/genai-strategy-03-prompt-techniques/3",
+     "ko": "퓨샷",
+     "def": "예시 2~5개로 분류 기준 전달",
+     "anchor": "lv2"
+    },
+    {
+     "id": "lab:concept/genai-strategy-03-prompt-techniques/4",
+     "ko": "퍼센트포인트",
+     "def": "두 비율의 차이",
+     "anchor": "lv2"
+    },
+    {
+     "id": "lab:concept/genai-strategy-03-prompt-techniques/5",
+     "ko": "사고 사슬(CoT)",
+     "def": "풀이 단계를 함께 쓰게 함",
+     "anchor": "lv3"
+    },
+    {
+     "id": "lab:concept/genai-strategy-03-prompt-techniques/6",
+     "ko": "제로샷 CoT",
+     "def": "“차근차근 생각해 보자” 한 줄 유도",
+     "anchor": "lv3"
+    },
+    {
+     "id": "lab:concept/genai-strategy-03-prompt-techniques/7",
+     "ko": "역할 부여",
+     "def": "관점과 정체성을 씌움",
+     "anchor": "lv4"
+    },
+    {
+     "id": "lab:concept/genai-strategy-03-prompt-techniques/8",
+     "ko": "RAFT",
+     "def": "역할·대상·형식·과업",
+     "anchor": "lv4"
+    },
+    {
+     "id": "lab:concept/genai-strategy-03-prompt-techniques/9",
+     "ko": "RAKTPF",
+     "def": "RAFT + 지식·정책",
+     "anchor": "lv4"
+    },
+    {
+     "id": "lab:concept/genai-strategy-03-prompt-techniques/10",
+     "ko": "체이닝",
+     "def": "단계를 나눠 결과를 잇기",
+     "anchor": "lv5"
+    },
+    {
+     "id": "lab:concept/genai-strategy-03-prompt-techniques/11",
+     "ko": "자기 평가",
+     "def": "기준으로 초안 재점검",
+     "anchor": "lv5"
+    },
+    {
+     "id": "lab:concept/genai-strategy-03-prompt-techniques/12",
+     "ko": "샘플링과 투표",
+     "def": "여러 후보를 기준 점수로 고르기",
+     "anchor": "lv5"
+    },
+    {
+     "id": "lab:concept/genai-strategy-03-prompt-techniques/13",
+     "ko": "평가 지표 4가지",
+     "def": "정확·관련·효율·일관",
+     "anchor": "lv6"
+    },
+    {
+     "id": "lab:concept/genai-strategy-03-prompt-techniques/14",
+     "ko": "프롬프트 라이브러리",
+     "def": "잘 된 프롬프트 모음",
+     "anchor": "lv6"
+    }
+   ],
+   "path": [
+    "목적·맥락·형식(2장)",
+    "4특징",
+    "예시 개수",
+    "사고 사슬",
+    "RAKTPF",
+    "체이닝·자기 평가",
+    "4지표 평가",
+    "실전 활용(4장)"
+   ]
+  },
+  {
+   "no": "04",
+   "file": "04_prompts_for_students.html",
+   "slug": "genai-strategy-04-prompts-for-students",
+   "title": "대학생을 위한 프롬프트 — 학습·과제·진로에 쓰는 질문 설계",
+   "terms": [
+    {
+     "id": "lab:concept/genai-strategy-04-prompts-for-students/0",
+     "ko": "5원칙",
+     "def": "명확·구체·예시·다양한 접근·후속 질문",
+     "anchor": "lv1"
+    },
+    {
+     "id": "lab:concept/genai-strategy-04-prompts-for-students/1",
+     "ko": "구조화 프롬프트",
+     "def": "상황·목표·정보·결과 모양 네 기둥",
+     "anchor": "lv2"
+    },
+    {
+     "id": "lab:concept/genai-strategy-04-prompts-for-students/2",
+     "ko": "4단계 대화 고도화",
+     "def": "넓게→좁게→근거→다듬기",
+     "anchor": "lv2"
+    },
+    {
+     "id": "lab:concept/genai-strategy-04-prompts-for-students/3",
+     "ko": "학습 지원 6장면",
+     "def": "설명·계획·퀴즈·카드·풀이·요약",
+     "anchor": "lv3"
+    },
+    {
+     "id": "lab:concept/genai-strategy-04-prompts-for-students/4",
+     "ko": "검산",
+     "def": "답을 원래 조건에 넣어 확인",
+     "anchor": "lv3"
+    },
+    {
+     "id": "lab:concept/genai-strategy-04-prompts-for-students/5",
+     "ko": "사람 검토 지점",
+     "def": "단계마다 사람이 확인할 곳",
+     "anchor": "lv4"
+    },
+    {
+     "id": "lab:concept/genai-strategy-04-prompts-for-students/6",
+     "ko": "발표 시간 배분",
+     "def": "시간 ÷ 슬라이드 수",
+     "anchor": "lv4"
+    },
+    {
+     "id": "lab:concept/genai-strategy-04-prompts-for-students/7",
+     "ko": "STAR",
+     "def": "상황·과제·행동·결과 답변 틀",
+     "anchor": "lv5"
+    },
+    {
+     "id": "lab:concept/genai-strategy-04-prompts-for-students/8",
+     "ko": "SMART",
+     "def": "구체·측정·달성·관련·기한",
+     "anchor": "lv6"
+    },
+    {
+     "id": "lab:concept/genai-strategy-04-prompts-for-students/9",
+     "ko": "윤리 점검표",
+     "def": "표절·출처·검증·개인정보·의존",
+     "anchor": "lv6"
+    }
+   ],
+   "path": [
+    "핵심 기법(3장)",
+    "5원칙",
+    "구조화",
+    "학습 지원",
+    "과제·발표",
+    "소통",
+    "SMART·윤리",
+    "창업 분석(5장)"
+   ]
+  },
+  {
+   "no": "05",
+   "file": "05_startup_prompt.html",
+   "slug": "genai-strategy-05-startup-analysis",
+   "title": "프롬프트로 창업 장부 미리 써 보기 — 카페·패션몰 업종 분석",
+   "terms": [
+    {
+     "id": "lab:concept/genai-strategy-05-startup-analysis/0",
+     "ko": "RTP-ASK-FC",
+     "def": "창업 분석 프롬프트의 8요소",
+     "anchor": "lv2"
+    },
+    {
+     "id": "lab:concept/genai-strategy-05-startup-analysis/1",
+     "ko": "14가지 기법",
+     "def": "창업 분석용 프롬프팅 도구",
+     "anchor": "lv3"
+    },
+    {
+     "id": "lab:concept/genai-strategy-05-startup-analysis/2",
+     "ko": "최소-최대 접근",
+     "def": "최악·최선 시나리오 비교",
+     "anchor": "lv3"
+    },
+    {
+     "id": "lab:concept/genai-strategy-05-startup-analysis/3",
+     "ko": "전환 퍼널",
+     "def": "노출→방문→장바구니→결제",
+     "anchor": "lv4"
+    },
+    {
+     "id": "lab:concept/genai-strategy-05-startup-analysis/4",
+     "ko": "전환율",
+     "def": "다음 단계로 넘어간 비율",
+     "anchor": "lv4"
+    },
+    {
+     "id": "lab:concept/genai-strategy-05-startup-analysis/5",
+     "ko": "반품률",
+     "def": "구매 중 반품 비율",
+     "anchor": "lv4"
+    },
+    {
+     "id": "lab:concept/genai-strategy-05-startup-analysis/6",
+     "ko": "민감도",
+     "def": "가정 변화에 대한 결과 변화",
+     "anchor": "lv4"
+    },
+    {
+     "id": "lab:concept/genai-strategy-05-startup-analysis/7",
+     "ko": "손익분기점",
+     "def": "이익이 0이 되는 매출",
+     "anchor": "lv5"
+    },
+    {
+     "id": "lab:concept/genai-strategy-05-startup-analysis/8",
+     "ko": "공헌이익률",
+     "def": "매출에서 변동비를 뺀 몫의 비율",
+     "anchor": "lv5"
+    },
+    {
+     "id": "lab:concept/genai-strategy-05-startup-analysis/9",
+     "ko": "좌석 회전",
+     "def": "좌석 하나를 하루 몇 명이 쓰나",
+     "anchor": "lv5"
+    },
+    {
+     "id": "lab:concept/genai-strategy-05-startup-analysis/10",
+     "ko": "SMART KPI",
+     "def": "구체·측정·달성·관련·기한 목표",
+     "anchor": "lv6"
+    },
+    {
+     "id": "lab:concept/genai-strategy-05-startup-analysis/11",
+     "ko": "에셋 일관성",
+     "def": "브랜드 에셋이 하나의 메시지인가",
+     "anchor": "lv6"
+    }
+   ],
+   "path": [
+    "대학생 활용(4장)",
+    "RTP-ASK-FC",
+    "14가지 기법",
+    "패션몰 퍼널·손익",
+    "카페 손익분기",
+    "SMART KPI·브랜딩",
+    "창업 과정 실습(6장)"
+   ]
+  },
+  {
+   "no": "06",
+   "file": "06_prompt_startup.html",
+   "slug": "genai-strategy-06-startup-process",
+   "title": "프롬프트로 창업하기 — 카페·패션 쇼핑몰 창업 프로세스 실습",
+   "terms": [
+    {
+     "id": "lab:concept/genai-strategy-06-startup-process/0",
+     "ko": "역할(R)",
+     "def": "어떤 전문가의 눈으로 답할지",
+     "anchor": "lv1"
+    },
+    {
+     "id": "lab:concept/genai-strategy-06-startup-process/1",
+     "ko": "SMART 목표",
+     "def": "판정할 수 있는 목표",
+     "anchor": "lv2"
+    },
+    {
+     "id": "lab:concept/genai-strategy-06-startup-process/2",
+     "ko": "페르소나",
+     "def": "구체적인 가상의 고객",
+     "anchor": "lv2"
+    },
+    {
+     "id": "lab:concept/genai-strategy-06-startup-process/3",
+     "ko": "정책(P)",
+     "def": "해법의 방향과 한계",
+     "anchor": "lv2"
+    },
+    {
+     "id": "lab:concept/genai-strategy-06-startup-process/4",
+     "ko": "스타일(S)",
+     "def": "브랜드의 말투와 거리감",
+     "anchor": "lv3"
+    },
+    {
+     "id": "lab:concept/genai-strategy-06-startup-process/5",
+     "ko": "지식(K)",
+     "def": "내가 조사해 넣는 사실",
+     "anchor": "lv3"
+    },
+    {
+     "id": "lab:concept/genai-strategy-06-startup-process/6",
+     "ko": "제약(C)",
+     "def": "예산·시간·인력·공간의 한계",
+     "anchor": "lv3"
+    },
+    {
+     "id": "lab:concept/genai-strategy-06-startup-process/7",
+     "ko": "목표 역산",
+     "def": "매출 목표 → 필요 방문자",
+     "anchor": "lv4"
+    },
+    {
+     "id": "lab:concept/genai-strategy-06-startup-process/8",
+     "ko": "상세페이지 틀",
+     "def": "상품 설명의 고정 형식",
+     "anchor": "lv4"
+    },
+    {
+     "id": "lab:concept/genai-strategy-06-startup-process/9",
+     "ko": "자기 일관성",
+     "def": "여러 방법이 겹치는 곳 찾기",
+     "anchor": "lv5"
+    },
+    {
+     "id": "lab:concept/genai-strategy-06-startup-process/10",
+     "ko": "샘플링 투표",
+     "def": "기준 점수로 후보 고르기",
+     "anchor": "lv5"
+    },
+    {
+     "id": "lab:concept/genai-strategy-06-startup-process/11",
+     "ko": "REACT",
+     "def": "생각→행동→관찰 되풀이",
+     "anchor": "lv5"
+    },
+    {
+     "id": "lab:concept/genai-strategy-06-startup-process/12",
+     "ko": "권리 확인",
+     "def": "상표·유사 이미지·이용 조건",
+     "anchor": "lv6"
+    }
+   ],
+   "path": [
+    "창업 업종 분석(5장)",
+    "역할",
+    "목표·정책·대상",
+    "스타일·지식·형식·제약",
+    "쇼핑몰 적용",
+    "고급 기법",
+    "브랜드·법적 점검",
+    "캐릭터 디자인(7장)"
+   ]
+  },
+  {
+   "no": "07",
+   "file": "07_character_prompt.html",
+   "slug": "genai-strategy-07-character-prompt",
+   "title": "캐릭터를 설계도로 그리기 — 캐릭터 디자인을 위한 프롬프트",
+   "terms": [
+    {
+     "id": "lab:concept/genai-strategy-07-character-prompt/0",
+     "ko": "캐릭터 프롬프트 6요소",
+     "def": "주제·표현·구도·조명·배경·제약",
+     "anchor": "lv1"
+    },
+    {
+     "id": "lab:concept/genai-strategy-07-character-prompt/1",
+     "ko": "정규화 출력",
+     "def": "자유 요청을 항목·수치 지시문으로",
+     "anchor": "lv1"
+    },
+    {
+     "id": "lab:concept/genai-strategy-07-character-prompt/2",
+     "ko": "시점·앵글",
+     "def": "보는 위치와 카메라 높낮이",
+     "anchor": "lv2"
+    },
+    {
+     "id": "lab:concept/genai-strategy-07-character-prompt/3",
+     "ko": "샷 타입",
+     "def": "카메라와 캐릭터의 거리",
+     "anchor": "lv2"
+    },
+    {
+     "id": "lab:concept/genai-strategy-07-character-prompt/4",
+     "ko": "감정 강도 %",
+     "def": "표정 요소의 세기를 수치로",
+     "anchor": "lv3"
+    },
+    {
+     "id": "lab:concept/genai-strategy-07-character-prompt/5",
+     "ko": "감정 시트",
+     "def": "표정 규칙 모음",
+     "anchor": "lv3"
+    },
+    {
+     "id": "lab:concept/genai-strategy-07-character-prompt/6",
+     "ko": "R-T-S-C",
+     "def": "마스코트 설계 틀",
+     "anchor": "lv3"
+    },
+    {
+     "id": "lab:concept/genai-strategy-07-character-prompt/7",
+     "ko": "Stickman 전략",
+     "def": "막대 인형으로 동작 먼저",
+     "anchor": "lv4"
+    },
+    {
+     "id": "lab:concept/genai-strategy-07-character-prompt/8",
+     "ko": "동작 라이브러리",
+     "def": "동사·강도·속도로 동작 모음",
+     "anchor": "lv4"
+    },
+    {
+     "id": "lab:concept/genai-strategy-07-character-prompt/9",
+     "ko": "JSON·Schema",
+     "def": "항목형 데이터와 규칙서",
+     "anchor": "lv5"
+    },
+    {
+     "id": "lab:concept/genai-strategy-07-character-prompt/10",
+     "ko": "파일 이름 규칙",
+     "def": "Project_Component_Type_LOD_Version",
+     "anchor": "lv5"
+    },
+    {
+     "id": "lab:concept/genai-strategy-07-character-prompt/11",
+     "ko": "재현성",
+     "def": "같은 결과를 다시 만들 수 있음",
+     "anchor": "lv6"
+    },
+    {
+     "id": "lab:concept/genai-strategy-07-character-prompt/12",
+     "ko": "피팅 검수",
+     "def": "색·로고·그림자 등 8항목",
+     "anchor": "lv6"
+    }
+   ],
+   "path": [
+    "창업 브랜딩(6장)",
+    "6요소",
+    "구도·카메라",
+    "표정·마스코트",
+    "Stickman",
+    "사양서",
+    "문서화·검수",
+    "데이터 분석(8장)"
+   ]
+  },
+  {
+   "no": "08",
+   "file": "08_data_analysis.html",
+   "slug": "genai-strategy-08-data-analysis",
+   "title": "코드 없이 배우는 데이터 분석 — 인공지능 모델을 활용한 분류와 회귀",
+   "terms": [
+    {
+     "id": "lab:concept/genai-strategy-08-data-analysis/0",
+     "ko": "분류",
+     "def": "출력이 이름인 예측 문제",
+     "anchor": "lv1"
+    },
+    {
+     "id": "lab:concept/genai-strategy-08-data-analysis/1",
+     "ko": "회귀",
+     "def": "출력이 숫자인 예측 문제",
+     "anchor": "lv1"
+    },
+    {
+     "id": "lab:concept/genai-strategy-08-data-analysis/2",
+     "ko": "임계값 규칙",
+     "def": "기준 숫자로 나누기",
+     "anchor": "lv2"
+    },
+    {
+     "id": "lab:concept/genai-strategy-08-data-analysis/3",
+     "ko": "보류(Hold)",
+     "def": "경계에서 판단 미루기",
+     "anchor": "lv2"
+    },
+    {
+     "id": "lab:concept/genai-strategy-08-data-analysis/4",
+     "ko": "계층형 분류",
+     "def": "기준을 차례로 적용",
+     "anchor": "lv3"
+    },
+    {
+     "id": "lab:concept/genai-strategy-08-data-analysis/5",
+     "ko": "선형 근사",
+     "def": "y = ax + b로 어림",
+     "anchor": "lv4"
+    },
+    {
+     "id": "lab:concept/genai-strategy-08-data-analysis/6",
+     "ko": "구간 보정",
+     "def": "범위마다 다른 배율",
+     "anchor": "lv4"
+    },
+    {
+     "id": "lab:concept/genai-strategy-08-data-analysis/7",
+     "ko": "MAE",
+     "def": "평균 절대 오차",
+     "anchor": "lv4"
+    },
+    {
+     "id": "lab:concept/genai-strategy-08-data-analysis/8",
+     "ko": "혼동행렬",
+     "def": "TP·TN·FP·FN 표",
+     "anchor": "lv5"
+    },
+    {
+     "id": "lab:concept/genai-strategy-08-data-analysis/9",
+     "ko": "정밀도·재현율",
+     "def": "판정 중 진짜 / 진짜 중 판정",
+     "anchor": "lv5"
+    },
+    {
+     "id": "lab:concept/genai-strategy-08-data-analysis/10",
+     "ko": "데이터 분할",
+     "def": "훈련·검증·테스트",
+     "anchor": "lv6"
+    },
+    {
+     "id": "lab:concept/genai-strategy-08-data-analysis/11",
+     "ko": "과적합",
+     "def": "훈련에만 맞음",
+     "anchor": "lv6"
+    },
+    {
+     "id": "lab:concept/genai-strategy-08-data-analysis/12",
+     "ko": "표준화",
+     "def": "단위·크기 맞추기",
+     "anchor": "lv6"
+    },
+    {
+     "id": "lab:concept/genai-strategy-08-data-analysis/13",
+     "ko": "검색 의도 분류",
+     "def": "정보·비교·구매형",
+     "anchor": "lv6"
+    }
+   ],
+   "path": [
+    "캐릭터 설계(7장)",
+    "분류·회귀",
+    "임계값과 보류",
+    "계층형 분류",
+    "선형 회귀",
+    "평가 지표",
+    "분할과 과적합",
+    "하네스(9장)"
+   ]
+  },
+  {
+   "no": "09",
+   "file": "09_harness_prompting.html",
+   "slug": "genai-strategy-09-harness-prompting",
+   "title": "AI에게 일하는 틀 씌우기 — 하네스 프롬프팅",
+   "terms": [
+    {
+     "id": "lab:concept/genai-strategy-09-harness-prompting/0",
+     "ko": "4계층",
+     "def": "프롬프트·컨텍스트·하네스·루프",
+     "anchor": "lv1"
+    },
+    {
+     "id": "lab:concept/genai-strategy-09-harness-prompting/1",
+     "ko": "하네스",
+     "def": "형식·기준·제약·추적을 묶은 작업 틀",
+     "anchor": "lv1"
+    },
+    {
+     "id": "lab:concept/genai-strategy-09-harness-prompting/2",
+     "ko": "경로 열거",
+     "def": "상황을 하나하나 나열",
+     "anchor": "lv2"
+    },
+    {
+     "id": "lab:concept/genai-strategy-09-harness-prompting/3",
+     "ko": "관문 설계",
+     "def": "통과 기준점만 세움",
+     "anchor": "lv2"
+    },
+    {
+     "id": "lab:concept/genai-strategy-09-harness-prompting/4",
+     "ko": "유사-하네스",
+     "def": "반구조화된 중간 단계",
+     "anchor": "lv3"
+    },
+    {
+     "id": "lab:concept/genai-strategy-09-harness-prompting/5",
+     "ko": "품질 관문",
+     "def": "객관적 합격 기준",
+     "anchor": "lv3"
+    },
+    {
+     "id": "lab:concept/genai-strategy-09-harness-prompting/6",
+     "ko": "추적 태그",
+     "def": "버전·날짜·과제 꼬리표",
+     "anchor": "lv3"
+    },
+    {
+     "id": "lab:concept/genai-strategy-09-harness-prompting/7",
+     "ko": "하네스 어휘 4축",
+     "def": "구조·품질·기억·안전",
+     "anchor": "lv4"
+    },
+    {
+     "id": "lab:concept/genai-strategy-09-harness-prompting/8",
+     "ko": "SSOT",
+     "def": "하나뿐인 기준 자료",
+     "anchor": "lv4"
+    },
+    {
+     "id": "lab:concept/genai-strategy-09-harness-prompting/9",
+     "ko": "메타 프롬프트",
+     "def": "상위 규칙 지시문",
+     "anchor": "lv5"
+    },
+    {
+     "id": "lab:concept/genai-strategy-09-harness-prompting/10",
+     "ko": "설계 루프",
+     "def": "틀 자체를 고치는 반복",
+     "anchor": "lv5"
+    },
+    {
+     "id": "lab:concept/genai-strategy-09-harness-prompting/11",
+     "ko": "실패 5종",
+     "def": "지어냄·구조 붕괴·재현 불가·맥락 오해·반복",
+     "anchor": "lv5"
+    },
+    {
+     "id": "lab:concept/genai-strategy-09-harness-prompting/12",
+     "ko": "발전 트랙",
+     "def": "네 단계 성장",
+     "anchor": "lv6"
+    },
+    {
+     "id": "lab:concept/genai-strategy-09-harness-prompting/13",
+     "ko": "12주 계획",
+     "def": "관찰→부착→자산화",
+     "anchor": "lv6"
+    }
+   ],
+   "path": [
+    "데이터 분석(8장)",
+    "4계층",
+    "관문 설계",
+    "유사-하네스",
+    "어휘·실전",
+    "루프·실패",
+    "발전 트랙",
+    "실전 연습장"
    ]
   }
- ],
- "refs": [
-  {
-   "id": "handout2026ch5prompt",
-   "title": "제5장 프롬프트 엔지니어링 활용 — 창업 업종분석: 카페·패션몰"
-  },
-  {
-   "id": "genaistrategy2026ch07",
-   "title": "제7장 캐릭터 디자인을 위한 프롬프트 (학생 배포용 교안)"
-  }
- ],
- "updated": "2026-11-10"
+ ]
 }
