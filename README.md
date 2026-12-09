@@ -47,7 +47,7 @@
 | 제3장 | [프롬프트 기법 도구함](03_prompt_techniques.html) | 프롬프트 엔지니어링 핵심기법 | 준비 중 |
 | 제4장 | [대학생을 위한 프롬프트](04_prompts_for_students.html) | 대학생을 위한 프롬프트 활용 | [교안](docs/pdf/ch04_lecture.pdf) · [12컷 만화](docs/pdf/ch04_comic.pdf) |
 | 제5장 | [프롬프트로 창업 장부 미리 써 보기](05_startup_prompt.html) | 프롬프트 엔지니어링 활용: 창업 업종분석(카페, 패션몰) | [교안](docs/pdf/ch05_lecture.pdf) |
-| 제6장 | [프롬프트로 창업하기](06_prompt_startup.html) | 프롬프트 엔지니어링 활용 — 창업 프로세스 실습 | 준비 중 |
+| 제6장 | [프롬프트로 창업하기](06_prompt_startup.html) | 프롬프트 엔지니어링 활용 — 창업 프로세스 실습 | [교안](docs/pdf/ch06_lecture.pdf) |
 | 제7장 | [캐릭터를 설계도로 그리기](07_character_prompt.html) | 캐릭터 디자인을 위한 프롬프트 | [교안](docs/pdf/ch07_lecture.pdf) |
 | 제8장 | [코드 없이 배우는 데이터 분석](08_data_analysis.html) | 인공지능 모델을 활용한 데이터 분석 | 준비 중 |
 | 제9장 | [AI에게 일하는 틀 씌우기](09_harness_prompting.html) | 프롬프트 엔지니어링 고급 기법 — 하네스 프롬프팅 | 준비 중 |

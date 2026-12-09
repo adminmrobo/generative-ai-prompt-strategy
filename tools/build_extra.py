@@ -65,7 +65,7 @@ BLURB = {
  8:('활용 편 ⑤','분류와 회귀를 프롬프트로 설계합니다. Fish 보류 규칙, Iris 계층 분류, 무게 회귀, 혼동행렬, 과적합까지.',['Iris 분류기','직선 맞추기','혼동행렬','개선 체크리스트']),
  9:('고급 편','프롬프트 바깥에 자료 범위·형식·관문·기록을 세우는 하네스 프롬프팅. 4계층, 관문 설계, 실패 5종, 12주 계획.',['계층 진단','하네스 조립기','실패 유형','단계 진단']),
 }
-PDFS = {1:[('교안','docs/pdf/ch01_lecture.pdf'),('12컷 만화','docs/pdf/ch01_comic.pdf')],2:[('교안','docs/pdf/ch02_lecture.pdf'),('12컷 만화','docs/pdf/ch02_comic.pdf')],4:[('교안','docs/pdf/ch04_lecture.pdf'),('12컷 만화','docs/pdf/ch04_comic.pdf')],5:[('교안','docs/pdf/ch05_lecture.pdf')],7:[('교안','docs/pdf/ch07_lecture.pdf')]}
+PDFS = {1:[('교안','docs/pdf/ch01_lecture.pdf'),('12컷 만화','docs/pdf/ch01_comic.pdf')],2:[('교안','docs/pdf/ch02_lecture.pdf'),('12컷 만화','docs/pdf/ch02_comic.pdf')],4:[('교안','docs/pdf/ch04_lecture.pdf'),('12컷 만화','docs/pdf/ch04_comic.pdf')],5:[('교안','docs/pdf/ch05_lecture.pdf')],6:[('교안','docs/pdf/ch06_lecture.pdf')],7:[('교안','docs/pdf/ch07_lecture.pdf')]}
 
 def index():
     H = [head('생성형 AI 활용 전략 — AI 연구실 해설 (목차)', '강의 「생성형 AI 활용 전략」 교안 9장을 처음 오신 분도 끝까지 읽을 수 있는 인터랙티브 해설 페이지로 옮긴 시리즈의 목차.', 'og_index.webp', B.SITE)]
